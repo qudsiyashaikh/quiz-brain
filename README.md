@@ -1,4 +1,7 @@
-# 🧠 Quiz Brain (Day 9 - Django Edition)
+# 🧠 Quiz Brain 
+
+<img width="593" height="473" alt="Screenshot 2026-12-14 185554" src="https://github.com/user-attachments/assets/5311338b-80f2-4468-8ae4-4e250d370b1d" />
+
 
 A browser-based **True/False Quiz** web application built with **Django** as **Project 9 (Day 9)** of my **60-Day Unique Python Projects Challenge**. Step through programming and web development trivia questions with live score tracking and a final score summary.
 
